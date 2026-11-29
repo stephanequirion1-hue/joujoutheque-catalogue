@@ -1,7 +1,7 @@
 {
-  "derniere_mise_a_jour": "2026-11-28T14:35:29.432Z",
-  "total": 1073,
-  "disponibles": 983,
+  "derniere_mise_a_jour": "2026-11-29T14:36:25.587Z",
+  "total": 1075,
+  "disponibles": 988,
   "jouets": [
     {
       "id": "0085",
@@ -95,10 +95,11 @@
         "Développement cognitif"
       ],
       "contenu": "-1 décodeur\n\n-1 filtre rouge\n\n-1 bloc-notes et 4 crayons\n\n-2 dés de 1 à 6 \n\n-2 dés de 7 à 12\n\n-1 planche de jeu\n\n-1 fiche suspects\n\n-54 jetons Agents | 9 jetons Interpol | 40 jetons Mire | 40 jetons Ordinateur Central\n\n-1 carnet de mission\n\n-Règles du jeu",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-01-17"
+      "date_acquisition": "2024-01-17",
+      "date_retour_prevue": "2026-12-19"
     },
     {
       "id": "0172",
@@ -119,11 +120,10 @@
         "Développement motricité fine"
       ],
       "contenu": "- 28 pièces",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2024-12-18",
-      "date_retour_prevue": "2026-12-03"
+      "date_acquisition": "2024-12-18"
     },
     {
       "id": "0816",
@@ -206,10 +206,11 @@
         "Développement social"
       ],
       "contenu": "- 2 cartes capitaine\n\n- 100 cartes question\n\n- instruction et 3 feuilles de pointage plastifié\n\n- 1 feutre à encre sèche\n\n-",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-09-07"
+      "date_acquisition": "2026-09-07",
+      "date_retour_prevue": "2026-12-19"
     },
     {
       "id": "0605",
@@ -314,11 +315,10 @@
         "Développement physique"
       ],
       "contenu": "avion",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-01-02",
-      "date_retour_prevue": "2026-12-03"
+      "date_acquisition": "2026-01-02"
     },
     {
       "id": "0578",
@@ -350,7 +350,7 @@
       "categories": [
         "Développement social"
       ],
-      "contenu": "- Avion pat patrouille\n\n- personnages : Marcus, Chasse, Ruben et Stella \n\n- accessoires dans l'armoire blanche, sac 0764",
+      "contenu": "- Avion pat patrouille\n\n- personnages : Marcus, Chasse, Ruben et Stella \n\n- 1 petite avions avec Marcus\n\n- accessoires dans l'armoire blanche, sac 0764",
       "statut": "Disponible",
       "disponible": true,
       "photo": null,
@@ -688,10 +688,11 @@
         "Développement social"
       ],
       "contenu": "- Bateau Pat Patrouille\n\n- 6 personnages : Marcus, Chase, Ruben, Zuma, Rocky, Everest\n\n- Accessoires dans l'armoire blanche",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-01-26"
+      "date_acquisition": "2026-01-26",
+      "date_retour_prevue": "2026-12-19"
     },
     {
       "id": "0963",
@@ -1460,11 +1461,10 @@
         "Développement physique"
       ],
       "contenu": "carte du monde + crayon",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-05-07",
-      "date_retour_prevue": "2026-12-03"
+      "date_acquisition": "2026-05-07"
     },
     {
       "id": "0562",
@@ -2056,6 +2056,18 @@
       "date_acquisition": "2025-03-27"
     },
     {
+      "id": "1180",
+      "nom": "Casse-Tête 550",
+      "categories": [
+        "Développement motricité fine"
+      ],
+      "contenu": "550 morceaux de Casse-Tête",
+      "statut": "Disponible",
+      "disponible": true,
+      "photo": null,
+      "date_acquisition": "2026-11-28"
+    },
+    {
       "id": "1082",
       "nom": "Casse-Tête 550",
       "categories": [
@@ -2592,11 +2604,10 @@
         "Développement social"
       ],
       "contenu": "- 16 colonies portuaires (4x4)\n\n- 36 unités (4x9)\n\n- 12 bateaux (4x3)\n\n- 8 colons (4x2)\n\n- 12 marqueurs (4x3)\n\n- 4 bateaux pirates (4x1)\n\n- 6 bancs de poissons\n\n- 24 sacs d'épices\n\n- 76 pièces d'or (40x1, 36x3)\n\n- Pièces de cadre → 1x : A1, A2, C1, C2, D1, D2, E, F, G           2x : B1, B2, B3\n\n- 6 tuiles Rivière d'or \n\n- 6 tuiles Banc de poissons\n\n- 6 tuiles Village d'épices\n\n- 8 tuiles et 6 jetons vert en dessous\n\n- 8 tuiles et 6 jetons orange en dessous\n\n- 6 jetons repaire de pirates \n\n- 3 fiches Mission\n\n- 3 fiches Point de Victoire (PV)\n\n- 4 fiches Coûts de construction",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-03-31",
-      "date_retour_prevue": "2026-12-03"
+      "date_acquisition": "2026-03-31"
     },
     {
       "id": "0684",
@@ -3052,11 +3063,10 @@
         "Développement du langage"
       ],
       "contenu": "-12 pièces\n\n-8 cartes\n\n-1 planche de jeu",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2024-01-16",
-      "date_retour_prevue": "2026-12-03"
+      "date_acquisition": "2024-01-16"
     },
     {
       "id": "0535",
@@ -3695,7 +3705,7 @@
       "disponible": false,
       "photo": null,
       "date_acquisition": "2024-11-07",
-      "date_retour_prevue": "2026-11-08"
+      "date_retour_prevue": "2026-12-19"
     },
     {
       "id": "0856",
@@ -3876,10 +3886,11 @@
         "Développement social"
       ],
       "contenu": "- Un costume de lion",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2025-11-28"
+      "date_acquisition": "2025-11-28",
+      "date_retour_prevue": "2026-12-19"
     },
     {
       "id": "0890",
@@ -4067,11 +4078,10 @@
         "Développement affectif"
       ],
       "contenu": "1 onepiece policier\n1 veste pare-balle\n1 casque",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2025-05-10",
-      "date_retour_prevue": "2026-12-03"
+      "date_acquisition": "2025-05-10"
     },
     {
       "id": "0898",
@@ -4719,6 +4729,20 @@
       "date_acquisition": "2024-01-24"
     },
     {
+      "id": "1179",
+      "nom": "Cube de bois Mélissa & Doug",
+      "categories": [
+        "Développement cognitif",
+        "Développement mémoire",
+        "Développement motricité fine"
+      ],
+      "contenu": "Un boitier en bois \n30 petit blocs",
+      "statut": "Disponible",
+      "disponible": true,
+      "photo": null,
+      "date_acquisition": "2026-11-28"
+    },
+    {
       "id": "0850",
       "nom": "Cube interactif Vtech",
       "categories": [
@@ -4749,11 +4773,10 @@
         "Développement social"
       ],
       "contenu": "- 48 cartes\n- 12 cubes\n- instructions",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-02-23",
-      "date_retour_prevue": "2026-12-03"
+      "date_acquisition": "2026-02-23"
     },
     {
       "id": "1052",
@@ -5234,11 +5257,10 @@
         "Développement cognitif"
       ],
       "contenu": "-198 cartes énigmes\n-1 bloc-notes\n-1 sablier\n-1 crayon\n-Règlements boite",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2025-05-08",
-      "date_retour_prevue": "2026-12-03"
+      "date_acquisition": "2025-05-08"
     },
     {
       "id": "1096",
@@ -5644,10 +5666,11 @@
         "Développement social"
       ],
       "contenu": "- 150 cartes de jeu\n\n- 1 crayon à encre sèche\n\n- 1 tableau blanc\n\n- instructions",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-04-07"
+      "date_acquisition": "2026-04-07",
+      "date_retour_prevue": "2026-12-19"
     },
     {
       "id": "0918",
@@ -6149,10 +6172,11 @@
         "Développement cognitif"
       ],
       "contenu": "36 Tuiles de jeu\n\n \n\n1 Livret de jeu\n\n \n\n1 Autocorrecteur",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-01-16"
+      "date_acquisition": "2024-01-16",
+      "date_retour_prevue": "2026-12-19"
     },
     {
       "id": "0255",
@@ -6173,10 +6197,11 @@
         "Développement social"
       ],
       "contenu": "4 barres constructions (2 rouge 2 vertes)\n\n6 gobelets bleus\n\n6 gobelets oranges\n\n1 carnet pour les règles",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-01-27"
+      "date_acquisition": "2024-01-27",
+      "date_retour_prevue": "2026-12-19"
     },
     {
       "id": "1036",
@@ -7886,11 +7911,10 @@
         "Développement cognitif"
       ],
       "contenu": "-1 plateau de jeu\n\n-5 tuiles de jeu avec fleur\n\n-2 figurines\n\n-3 sapins\n\n-1 maison\n\n-1 livret de 48 défis\n\n-1 bande dessinée\n\n-Règles du jeu",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2024-01-17",
-      "date_retour_prevue": "2026-12-03"
+      "date_acquisition": "2024-01-17"
     },
     {
       "id": "0261",
@@ -8021,10 +8045,11 @@
         "Développement social"
       ],
       "contenu": "1 plateau de jeu\n240 wagon ( 45 couleur: bleu, rouge, vert, jaune, et noir)\n142 cartes illustrées:\n110 cartes wagon:\n110 cartes 110 cartes wagon: ( 12 de chaque type: violet, blanc, bleu, jaune, orange, noir, rouge et vert et 14 locomotive multi color)\n30 cartes destination\nune carte de résumé, \nune carte ‘’chemin le plus long'\n5 marqueur de score ( 1 pour chaque joueur: bleu, rouge vert, jaune et noir)",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2025-07-31"
+      "date_acquisition": "2025-07-31",
+      "date_retour_prevue": "2026-12-19"
     },
     {
       "id": "0365",
@@ -9009,11 +9034,10 @@
         "Développement physique"
       ],
       "contenu": "8 chaise verte\n8 chaise rouge\n8 chaise bleu",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2025-07-11",
-      "date_retour_prevue": "2026-12-03"
+      "date_acquisition": "2025-07-11"
     },
     {
       "id": "0516",
@@ -9122,11 +9146,10 @@
         "Développement cognitif"
       ],
       "contenu": "-1 porte carte\n\n-48 cartes Bambini (bleues)\n\n-48 cartes Moderato (jaunes)\n\n-48 cartes fortissimo (rouges)\n\n-42 jetons M.Gelato\n\n-4 ensembles de jetons (16X4= 64 jetons)\n\n-1 chevalet (bleu)\n\n-4 cachettes( voitures Gelato)\n\n-Règlement",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2024-01-16",
-      "date_retour_prevue": "2026-11-14"
+      "date_acquisition": "2024-01-16"
     },
     {
       "id": "0973",
@@ -9680,10 +9703,11 @@
         "Développement cognitif"
       ],
       "contenu": "- 1 plateau de jeu\n- 6 pions personnage avec support ( donc 1 fait à la main en carton)\n- 50 jetons action\n- 6 cartes de mission\n- 1 dé\n- règle du jeu",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2025-06-19"
+      "date_acquisition": "2025-06-19",
+      "date_retour_prevue": "2026-12-19"
     },
     {
       "id": "0561",
@@ -10513,10 +10537,11 @@
         "Développement social"
       ],
       "contenu": "-1 plateau de jeu\n\n-4 cornichons\n\n-4 laitues\n\n-4 tomates\n\n-4 oignions\n\n-4 fromages\n\n-4 boulettes de viande\n\n-4 ketchups\n\n-4 moutardes\n\n-1 dé\n\n-4 pions (jaune,vert,bleu,rouge)",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-01-16"
+      "date_acquisition": "2024-01-16",
+      "date_retour_prevue": "2026-12-19"
     },
     {
       "id": "0915",
@@ -10561,11 +10586,10 @@
         "Développement cognitif"
       ],
       "contenu": "24 Puzzles",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2025-01-09",
-      "date_retour_prevue": "2026-12-03"
+      "date_acquisition": "2025-01-09"
     },
     {
       "id": "0506",
@@ -10659,10 +10683,11 @@
         "Développement motricité fine"
       ],
       "contenu": "Puzzle jungle 35 morceaux",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-07-31"
+      "date_acquisition": "2026-07-31",
+      "date_retour_prevue": "2026-12-19"
     },
     {
       "id": "0720",
@@ -10986,11 +11011,10 @@
         "Développement cognitif"
       ],
       "contenu": "- 12 voitures\n- 4 camions\n- 1 grille d'embouteillage\n- 60 cartes défis",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2025-09-08",
-      "date_retour_prevue": "2026-11-28"
+      "date_acquisition": "2025-09-08"
     },
     {
       "id": "0903",
@@ -11048,11 +11072,10 @@
         "Développement motricité fine"
       ],
       "contenu": "- 1 plan de jeu turquoise\n- 1 iceberg \n- 1 drapeau\n- 25 pingouins ( 1 en supplémentaire)\n-",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2025-05-28",
-      "date_retour_prevue": "2026-11-14"
+      "date_acquisition": "2025-05-28"
     },
     {
       "id": "0804",
@@ -11268,10 +11291,11 @@
         "Développement physique"
       ],
       "contenu": "- sac de transport\n- 3 ballons\n- cadre rond avec pieds\n- filet",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2025-06-17"
+      "date_acquisition": "2025-06-17",
+      "date_retour_prevue": "2026-12-19"
     },
     {
       "id": "0396",
@@ -11426,11 +11450,10 @@
         "Développement social"
       ],
       "contenu": "-90 cartes\n\n-Règles du jeu",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2024-01-17",
-      "date_retour_prevue": "2026-12-03"
+      "date_acquisition": "2024-01-17"
     },
     {
       "id": "0687",
@@ -11621,10 +11644,11 @@
         "Développement motricité fine"
       ],
       "contenu": "1 table de billard\n2 bâtons\n1 triangle\n16 boules\nrègles du jeu",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-05-27"
+      "date_acquisition": "2026-05-27",
+      "date_retour_prevue": "2026-12-19"
     },
     {
       "id": "0534",
@@ -12020,11 +12044,10 @@
         "Développement social"
       ],
       "contenu": "6 plateaux de ville ( grille 4X4 )\n           126 bâtiments ,90 cubes de ressources en bois ( bois ,blé, brique, verre, pierre. )\n            25 cartes Bâtiment, 15 cartes Monument, 15 cartes Ressource.\n           1 marqueur  Maître Bâtisseur ( marteau),1 bloc de score et 1 livret de règles",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-04-15",
-      "date_retour_prevue": "2026-12-03"
+      "date_acquisition": "2026-04-15"
     },
     {
       "id": "0715",
@@ -12057,11 +12080,10 @@
         "Développement physique"
       ],
       "contenu": "- 1 plateau de jeu\n\n- 1cadran avec 1 aiguille géante\n\n- 11 rouleaux en mousse\n\n- 11 cartes actions\n\n- 12 cartes trophée\n\n- Règles du jeu",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-03-31",
-      "date_retour_prevue": "2026-11-28"
+      "date_acquisition": "2026-03-31"
     },
     {
       "id": "0937",
@@ -12141,7 +12163,7 @@
       "categories": [
         "Développement social"
       ],
-      "contenu": "- 1 tour de pat patrouille\n\n- 2 petites voiture\n\n- 2 personnages\naccessoires dans l'armoire blanche",
+      "contenu": "- 1 tour de pat patrouille\n\n- 4 petites voiture\n\n- 4 personnages\naccessoires dans l'armoire blanche",
       "statut": "Disponible",
       "disponible": true,
       "photo": null,
@@ -12251,10 +12273,11 @@
         "Développement physique"
       ],
       "contenu": "Trampoline",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-12-14"
+      "date_acquisition": "2024-12-14",
+      "date_retour_prevue": "2026-12-19"
     },
     {
       "id": "0526",
@@ -12289,11 +12312,10 @@
         "Développement social"
       ],
       "contenu": "- 6 dés\n\n- 1 bloc notes\n\n- 4 crayons feutres\n\n- instructions",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-10-14",
-      "date_retour_prevue": "2026-12-03"
+      "date_acquisition": "2026-10-14"
     },
     {
       "id": "0767",
@@ -12542,10 +12564,11 @@
         "Développement du langage"
       ],
       "contenu": "- 1 mode d'emploi\n- 8 tuiles de votes\n- 1 jeton patate\n- 49 cartes patate\n- 49 cartes vélo\n- 1 plateau de score",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-09-20"
+      "date_acquisition": "2024-09-20",
+      "date_retour_prevue": "2026-12-19"
     },
     {
       "id": "0445",
@@ -12823,11 +12846,10 @@
         "Développement social"
       ],
       "contenu": "35 panier en bois ( 7 X chaque couleurs)\n56 Champignons en bois ( 14 X Chaque variétés) \n1 jeton premier joueur\n4 plateaux Coin à champignons\n16 cartes d'information\nlivret d'instructions",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-05-07",
-      "date_retour_prevue": "2026-12-03"
+      "date_acquisition": "2026-05-07"
     },
     {
       "id": "0390",
@@ -12896,10 +12918,11 @@
         "Développement social"
       ],
       "contenu": "- 88 jetons\n- 4 planches de jeu\n- 5 dés animaux\n- 1 gobelet\n- règle du jeu",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-04-30"
+      "date_acquisition": "2024-04-30",
+      "date_retour_prevue": "2026-12-19"
     },
     {
       "id": "0259",
