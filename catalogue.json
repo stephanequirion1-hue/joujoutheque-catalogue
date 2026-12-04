@@ -1,7 +1,7 @@
 {
-  "derniere_mise_a_jour": "2026-12-03T05:40:57.612Z",
+  "derniere_mise_a_jour": "2026-12-04T06:24:23.311Z",
   "total": 1094,
-  "disponibles": 1004,
+  "disponibles": 1002,
   "jouets": [
     {
       "id": "0085",
@@ -10,10 +10,11 @@
         "Développement du langage"
       ],
       "contenu": "-2 pièces \"Je compte de ...\"\n\n-10 morceaux \"Mains\"\n\n-10 morceaux \"Chiffres\"\n\n-10 morceaux \"Dés\"\n\n-10 pièces \"Animaux\"\n\n-10 morceaux \"Nourriture\"\n\n-Règles du jeu",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-01-18"
+      "date_acquisition": "2024-01-18",
+      "date_retour_prevue": "2026-12-24"
     },
     {
       "id": "1035",
@@ -531,10 +532,11 @@
         "Développement physique"
       ],
       "contenu": "- 1 Ballon de soccer gros blanc et bleu\n\n- 8 cônes oranges\n\n-",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2025-06-06"
+      "date_acquisition": "2025-06-06",
+      "date_retour_prevue": "2026-12-24"
     },
     {
       "id": "0658",
@@ -1254,12 +1256,11 @@
       "categories": [
         "Développement social"
       ],
-      "contenu": "- 1 caisse enregistreuse\n\n- 3 pièces de monnaies ( 0.10 - 0.50 - 0.25 )\n\n- 7 argents de papier\n\n- 1 carte de crédit\n\n- 4 légumes,1 panier, 1 clef, 6 billets  (Martin Messier)",
-      "statut": "Emprunté",
-      "disponible": false,
+      "contenu": "- 1 caisse enregistreuse\n\n- 3 pièces de monnaies ( 0.10 - 0.50 - 0.25 )\n\n- 8 argents de papier\n\n- 1 carte de crédit\n\n- 4 légumes,1 panier, 1 clef,",
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2025-04-01",
-      "date_retour_prevue": "2026-11-14"
+      "date_acquisition": "2025-04-01"
     },
     {
       "id": "0512",
@@ -8323,10 +8324,11 @@
         "Développement affectif"
       ],
       "contenu": "-4 pions (1 feu, 3 pompiers)\n-49 cartes\n-1 plateau\n-Règlements",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2025-09-09"
+      "date_acquisition": "2025-09-09",
+      "date_retour_prevue": "2026-12-24"
     },
     {
       "id": "0192",
@@ -8335,11 +8337,10 @@
         "Développement du langage"
       ],
       "contenu": "-27 jetons feuilles\n\n-53 jetons noix\n\n-21 cartes \"Apprentis écureuils\"\n\n-21 cartes \"Écureuils aguerris\"\n\n-1 tableau correcteur\n\n-Règlements",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2024-01-12",
-      "date_retour_prevue": "2026-11-14"
+      "date_acquisition": "2024-01-12"
     },
     {
       "id": "0421",
@@ -12581,10 +12582,11 @@
         "Développement motricité fine"
       ],
       "contenu": "Tricycle vert et bleu en plastique et métal “My 1st Huffy”",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-11-16"
+      "date_acquisition": "2024-11-16",
+      "date_retour_prevue": "2026-12-24"
     },
     {
       "id": "0871",
