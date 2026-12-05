@@ -1,6 +1,6 @@
 {
-  "derniere_mise_a_jour": "2026-12-04T06:24:23.311Z",
-  "total": 1094,
+  "derniere_mise_a_jour": "2026-12-05T14:44:56.459Z",
+  "total": 1096,
   "disponibles": 1002,
   "jouets": [
     {
@@ -316,10 +316,11 @@
         "Développement physique"
       ],
       "contenu": "avion",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-01-02"
+      "date_acquisition": "2026-01-02",
+      "date_retour_prevue": "2026-12-25"
     },
     {
       "id": "0578",
@@ -1293,10 +1294,11 @@
         "Développement social"
       ],
       "contenu": "- 1 camion + trailer \n\n- 1 avion",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-08-14"
+      "date_acquisition": "2026-08-14",
+      "date_retour_prevue": "2026-12-25"
     },
     {
       "id": "0604",
@@ -1342,10 +1344,11 @@
         "Développement social"
       ],
       "contenu": "camion pat patrouille + accessoire : 57.60\ncamion pompier + figurine Marcus : 12.99\n- 2 Quad, 1 Ryder\n\n- 1 figurine Marcus avec Camion pompier\n\n- 3 petites figurine : Everest ,Marcus, Rubble \n\nAccessoires ranger armoire sac # 0867",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2025-11-03"
+      "date_acquisition": "2025-11-03",
+      "date_retour_prevue": "2026-12-25"
     },
     {
       "id": "0608",
@@ -2396,6 +2399,18 @@
       "date_acquisition": "2026-12-01"
     },
     {
+      "id": "1201",
+      "nom": "Casse-Tête Dumbas 500 morceaux",
+      "categories": [
+        "Développement motricité fine"
+      ],
+      "contenu": "500 morceaux",
+      "statut": "Disponible",
+      "disponible": true,
+      "photo": null,
+      "date_acquisition": "2026-12-04"
+    },
+    {
       "id": "0436",
       "nom": "Casse-tête en bois",
       "categories": [
@@ -2504,6 +2519,18 @@
       "disponible": true,
       "photo": null,
       "date_acquisition": "2024-01-16"
+    },
+    {
+      "id": "1200",
+      "nom": "Casse-Tête fool billard 1000 morceaux",
+      "categories": [
+        "Développement motricité fine"
+      ],
+      "contenu": "1000 morceaux",
+      "statut": "Disponible",
+      "disponible": true,
+      "photo": null,
+      "date_acquisition": "2026-12-04"
     },
     {
       "id": "1182",
@@ -8843,11 +8870,10 @@
         "Développement motricité fine"
       ],
       "contenu": "6 cartes costumes recto-verso¸\n59 aimants",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2025-03-27",
-      "date_retour_prevue": "2026-11-16"
+      "date_acquisition": "2025-03-27"
     },
     {
       "id": "0532",
@@ -10563,10 +10589,11 @@
         "Développement physique"
       ],
       "contenu": "- 1 plasma car\n- * Livret d'assemblage et clé hexagonale dans notre armoire *",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2025-06-05"
+      "date_acquisition": "2025-06-05",
+      "date_retour_prevue": "2026-12-25"
     },
     {
       "id": "0476",
@@ -10829,11 +10856,10 @@
         "Développement motricité fine"
       ],
       "contenu": "Puzzle dinosaure 35 morceaux",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-07-31",
-      "date_retour_prevue": "2026-11-23"
+      "date_acquisition": "2026-07-31"
     },
     {
       "id": "0159",
@@ -11348,8 +11374,6 @@
       "id": "1188",
       "nom": "Scrabble Slam",
       "categories": [
-        "Développement cognitif",
-        "Développement mémoire",
         "Développement du langage"
       ],
       "contenu": "55 cartes",
