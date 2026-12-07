@@ -1,7 +1,7 @@
 {
-  "derniere_mise_a_jour": "2026-12-06T14:44:15.811Z",
+  "derniere_mise_a_jour": "2026-12-07T17:37:41.672Z",
   "total": 1096,
-  "disponibles": 1002,
+  "disponibles": 1000,
   "jouets": [
     {
       "id": "0085",
@@ -316,11 +316,10 @@
         "Développement physique"
       ],
       "contenu": "avion",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-01-02",
-      "date_retour_prevue": "2026-12-25"
+      "date_acquisition": "2026-01-02"
     },
     {
       "id": "0578",
@@ -1335,7 +1334,7 @@
       "disponible": false,
       "photo": null,
       "date_acquisition": "2025-12-18",
-      "date_retour_prevue": "2026-11-28"
+      "date_retour_prevue": "2026-12-27"
     },
     {
       "id": "0867",
@@ -8291,10 +8290,11 @@
         "Développement affectif"
       ],
       "contenu": "- 1 plateau de jeu\n- 80 chariots (blancs noires mauves oranges) + 8 extras\n- 72 cartes\n- 33 tickets\n- 1 carte jackpot\n- 4 cartes bonus\n- Règlements",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-10-24"
+      "date_acquisition": "2024-10-24",
+      "date_retour_prevue": "2026-12-27"
     },
     {
       "id": "0557",
@@ -9266,10 +9266,11 @@
         "Développement physique"
       ],
       "contenu": "8 chaise verte\n8 chaise rouge\n8 chaise bleu",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2025-07-11"
+      "date_acquisition": "2025-07-11",
+      "date_retour_prevue": "2026-12-27"
     },
     {
       "id": "0516",
@@ -10686,10 +10687,11 @@
         "Développement physique"
       ],
       "contenu": "- 6 épées Bleues\n\n- 6 épées vertes\n\n- 6 épées jaunes\n\n- 6 épées rouges\n\n- 1 tonneau\n\n- 1 pirate",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-01-17"
+      "date_acquisition": "2024-01-17",
+      "date_retour_prevue": "2026-12-27"
     },
     {
       "id": "0792",
