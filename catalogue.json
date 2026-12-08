@@ -1,5 +1,5 @@
 {
-  "derniere_mise_a_jour": "2026-12-07T17:37:41.672Z",
+  "derniere_mise_a_jour": "2026-12-08T17:14:53.353Z",
   "total": 1096,
   "disponibles": 1000,
   "jouets": [
@@ -2978,11 +2978,10 @@
         "Développement motricité fine"
       ],
       "contenu": "- 4 blocs : 1 vert, 1 rouge, 1 bleu, 1 orange.\n\n- 3 tours : 1 petite, 1 moyenne, 1 longue.\n\n- 1 règle du jeu\n\n- 1 cahier de défi",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2024-01-17",
-      "date_retour_prevue": "2026-12-15"
+      "date_acquisition": "2024-01-17"
     },
     {
       "id": "0598",
@@ -3233,10 +3232,11 @@
         "Développement motricité fine"
       ],
       "contenu": "-Clé d'auto sonore de marque Battat\n \n*Inclus 2 piles AAA",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-01-20"
+      "date_acquisition": "2024-01-20",
+      "date_retour_prevue": "2026-12-29"
     },
     {
       "id": "0348",
@@ -5427,11 +5427,10 @@
         "Développement motricité fine"
       ],
       "contenu": "- 1 crayon à encre effaçable\n- 40 cartes",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-02-02",
-      "date_retour_prevue": "2026-12-15"
+      "date_acquisition": "2026-02-02"
     },
     {
       "id": "0132",
@@ -11588,10 +11587,11 @@
         "Développement du langage"
       ],
       "contenu": "- 10 cartes sons modèles\n\n- 4 caches\n\n- 58 carte sons et cartes rimes\n\n- 1 carte Mistigri",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-09-10"
+      "date_acquisition": "2026-09-10",
+      "date_retour_prevue": "2026-12-29"
     },
     {
       "id": "0993",
