@@ -1,7 +1,7 @@
 {
-  "derniere_mise_a_jour": "2026-12-08T17:14:53.353Z",
+  "derniere_mise_a_jour": "2026-12-09T19:29:10.631Z",
   "total": 1096,
-  "disponibles": 1000,
+  "disponibles": 993,
   "jouets": [
     {
       "id": "0085",
@@ -4967,10 +4967,11 @@
         "Développement social"
       ],
       "contenu": "- 48 cartes\n- 12 cubes\n- instructions",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-02-23"
+      "date_acquisition": "2026-02-23",
+      "date_retour_prevue": "2026-12-30"
     },
     {
       "id": "1052",
@@ -6779,10 +6780,11 @@
         "Développement social"
       ],
       "contenu": "- 300 cartes de chansons Rock\n\n- 37 jetons Hitster",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-04-19"
+      "date_acquisition": "2026-04-19",
+      "date_retour_prevue": "2026-12-30"
     },
     {
       "id": "0052",
@@ -6976,11 +6978,10 @@
         "Développement affectif"
       ],
       "contenu": "-7 flacons (15 pompons chaque)\n-105 pompons\n-1 miroir et 1 roulette\n-14 cartes Émotion\n-10 cartes Yoga\n-1 visage magnétique et 35 aimants\n-Règles du jeu",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2024-01-17",
-      "date_retour_prevue": "2026-11-24"
+      "date_acquisition": "2024-01-17"
     },
     {
       "id": "0312",
@@ -7520,10 +7521,11 @@
         "Développement du langage"
       ],
       "contenu": "110 cartes\n7 chevalets\n7 chiffonnettes\n3 crayons à encre sèche\nfeuillet de règles",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-04-21"
+      "date_acquisition": "2026-04-21",
+      "date_retour_prevue": "2026-12-30"
     },
     {
       "id": "0714",
@@ -9779,10 +9781,11 @@
         "Développement du langage"
       ],
       "contenu": "50 cartes devinette de 10 couleurs différents\n\n50 jetons jouet (rectangulaires)\n\n4 cartes coffre à jouets\n\nfeuille de règlement",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-01-27"
+      "date_acquisition": "2024-01-27",
+      "date_retour_prevue": "2026-12-30"
     },
     {
       "id": "0375",
@@ -9840,10 +9843,11 @@
         "Développement social"
       ],
       "contenu": "- 7 cartes .7 pions\n\n- 59 cartes joueur,4 cartes aide de jeu, 48 cartes propagation\n\n- 96 cubes maladie\n\n- Marqueurs : 4 remèdes, 1 vitesse de propagation, 1 éclosion \n6 station de recherche 1 plateau carte du monde.\n1 règle du jeu",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-03-23"
+      "date_acquisition": "2026-03-23",
+      "date_retour_prevue": "2026-12-30"
     },
     {
       "id": "0555",
@@ -10226,10 +10230,11 @@
         "Développement du langage"
       ],
       "contenu": "-8 pieds de casse-tête (maison 2)\n\n-9 cartes fenêtres\n\n-9 cartes d'actions vertes\n\n-9 cartes d'actions jaunes\n\n-9 cartes d'actions oranges\n\n-9 cartes d'actions rouges\n\n-Règles du jeu",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-01-22"
+      "date_acquisition": "2024-01-22",
+      "date_retour_prevue": "2026-12-30"
     },
     {
       "id": "0228",
@@ -10759,10 +10764,11 @@
         "Développement social"
       ],
       "contenu": "- 1 poupée\n- 1 pousette rose et blanche en plastique\n- 1 paire de soulier,1 pyjamas bleu, 1 bavette bleu, 1 collier avec médaille argent, 1 chapeau bleu.\n- 1 couche, 1 paire de lunette, 1 suce bleu, 1 biberon bleu,\n- 1 salopette jeans avec t-shirt et chapeau\n- 1 jean\n- 1 pyjamas à carreaux rouge",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-01-13"
+      "date_acquisition": "2026-01-13",
+      "date_retour_prevue": "2026-12-30"
     },
     {
       "id": "0256",
@@ -12168,10 +12174,11 @@
         "Développement social"
       ],
       "contenu": "- 1 livret de règles\n\n- 1 plateau de jeu \n\n- 5 plateaux individuels\n\n- 17 cartes Corporation\n\n- 208 cartes Projet\n\n- 8 cartes Aide de jeu\n\n- 202 cubes Ressources (45 or, 30 argent, 127 bronze)\n\n- 200 cubes Joueur (40 de chaque couleurs)\n\n- 3 marqueurs pour le plateau (3 cubes blanc)\n\n- 9 tuiles Océan\n\n- 60 tuiles Cité/Forêt\n\n- 11 tuiles Spéciales\n\n- 1 marqueur premier joueur",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-07-07"
+      "date_acquisition": "2026-07-07",
+      "date_retour_prevue": "2026-12-30"
     },
     {
       "id": "0582",
