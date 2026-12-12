@@ -1,5 +1,5 @@
 {
-  "derniere_mise_a_jour": "2026-12-11T22:28:45.032Z",
+  "derniere_mise_a_jour": "2026-12-12T21:06:10.369Z",
   "total": 1097,
   "disponibles": 998,
   "jouets": [
@@ -4111,11 +4111,10 @@
       "nom": "Costume : Mario Bross",
       "categories": [],
       "contenu": "- costume\n\n- gants blanc\n\n- chapeau rouge\n\n- moustache sur bâtonnet",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-10-10",
-      "date_retour_prevue": "2026-10-31"
+      "date_acquisition": "2026-10-10"
     },
     {
       "id": "0789",
@@ -4595,8 +4594,7 @@
       "statut": "Emprunté",
       "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-10-10",
-      "date_retour_prevue": "2026-10-31"
+      "date_acquisition": "2026-10-10"
     },
     {
       "id": "0619",
@@ -6116,7 +6114,7 @@
     },
     {
       "id": "0508",
-      "nom": "Fool Billard",
+      "nom": "Fool Billiard",
       "categories": [
         "Développement cognitif"
       ],
@@ -6973,10 +6971,11 @@
         "Développement affectif"
       ],
       "contenu": "-7 flacons (15 pompons chaque)\n-105 pompons\n-1 miroir et 1 roulette\n-14 cartes Émotion\n-10 cartes Yoga\n-1 visage magnétique et 35 aimants\n-Règles du jeu",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-01-17"
+      "date_acquisition": "2024-01-17",
+      "date_retour_prevue": "2027-01-02"
     },
     {
       "id": "0312",
@@ -7479,11 +7478,10 @@
         "Développement physique"
       ],
       "contenu": "- 70 cartes\n\n- 1 Totem\n\n- 2 Livrets de règles\n\n- 1 sac de transport",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2025-06-10",
-      "date_retour_prevue": "2026-10-31"
+      "date_acquisition": "2025-06-10"
     },
     {
       "id": "0364",
@@ -7751,11 +7749,10 @@
         "Développement mémoire"
       ],
       "contenu": "- 40 Cartes pirates\n- 1 ile ( plateau)\n- 10 cartes rondes\n- 4 cachettes\n-",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2024-10-02",
-      "date_retour_prevue": "2026-12-09"
+      "date_acquisition": "2024-10-02"
     },
     {
       "id": "0990",
@@ -9177,10 +9174,11 @@
         "Développement motricité fine"
       ],
       "contenu": "4 pion, 1 vert, 1 jaune, 1 bleu et 1 rouge\n1 plateau\nrèglement \n1 dé rouge",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2025-07-25"
+      "date_acquisition": "2025-07-25",
+      "date_retour_prevue": "2027-01-02"
     },
     {
       "id": "1063",
@@ -10177,10 +10175,11 @@
         "Développement cognitif"
       ],
       "contenu": "-32 cartes créatures\n\n-4 planches aide-mémoires recto-verso\n\n-Règles du jeu",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-01-22"
+      "date_acquisition": "2024-01-22",
+      "date_retour_prevue": "2027-01-02"
     },
     {
       "id": "0028",
@@ -10275,10 +10274,11 @@
         "Développement du langage"
       ],
       "contenu": "-3 jeux de 54 cartes\n\n-Guide d'accompagnement / Règles du jeu",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-01-12"
+      "date_acquisition": "2024-01-12",
+      "date_retour_prevue": "2027-01-02"
     },
     {
       "id": "0209",
@@ -12985,11 +12985,10 @@
         "Développement du langage"
       ],
       "contenu": "- 6 planches images\n\n- 6 liste de mots\n\n- cartes ; 20 bleus, 20 vertes, 20 rouge, 20 oranges, 19 mauves, 19 brunes",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-03-24",
-      "date_retour_prevue": "2026-12-09"
+      "date_acquisition": "2026-03-24"
     },
     {
       "id": "0522",
