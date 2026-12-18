@@ -1,7 +1,7 @@
 {
-  "derniere_mise_a_jour": "2026-12-17T11:57:33.275Z",
+  "derniere_mise_a_jour": "2026-12-18T11:39:32.166Z",
   "total": 1097,
-  "disponibles": 1002,
+  "disponibles": 1000,
   "jouets": [
     {
       "id": "0085",
@@ -5178,10 +5178,11 @@
         "Développement cognitif"
       ],
       "contenu": "- 2x12 molette/engrenage de vote (24 au total, 2 de chaque couleur)\n\n- 12 pions lapin en bois\n\n- 84 cartes\n\n- instruction de construction\n\n- 1 plateau de jeu\n\n- règlement en français et en anglais",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2025-08-02"
+      "date_acquisition": "2025-08-02",
+      "date_retour_prevue": "2027-01-07"
     },
     {
       "id": "0858",
@@ -7176,10 +7177,11 @@
         "Développement physique"
       ],
       "contenu": "1 support de rangement\n2 boules\n10 quilles  (2 jaunes, 2 vertes, 2 rouges, 2 orange, 2 bleues)",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-12-01"
+      "date_acquisition": "2026-12-01",
+      "date_retour_prevue": "2027-01-07"
     },
     {
       "id": "0784",
