@@ -1,7 +1,7 @@
 {
-  "derniere_mise_a_jour": "2026-12-18T11:39:32.166Z",
+  "derniere_mise_a_jour": "2026-12-19T11:05:02.890Z",
   "total": 1097,
-  "disponibles": 1000,
+  "disponibles": 1003,
   "jouets": [
     {
       "id": "0085",
@@ -206,11 +206,10 @@
         "Développement social"
       ],
       "contenu": "- 2 cartes capitaine\n\n- 100 cartes question\n\n- instruction et 3 feuilles de pointage plastifié\n\n- 1 feutre à encre sèche\n\n-",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-09-07",
-      "date_retour_prevue": "2026-12-19"
+      "date_acquisition": "2026-09-07"
     },
     {
       "id": "0605",
@@ -6787,11 +6786,10 @@
         "Développement motricité fine"
       ],
       "contenu": "- pièces chiffre de 1 -5\n\n- 1 hibou",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2024-01-17",
-      "date_retour_prevue": "2026-11-27"
+      "date_acquisition": "2024-01-17"
     },
     {
       "id": "0909",
@@ -6850,11 +6848,10 @@
         "Développement mémoire"
       ],
       "contenu": "-1 planche en bois (Tapis) \n\n-1 morceau de bois vert (Lit)\n\n-1 oreiller bleu (Carré de tissus)\n\n-1 doudou rouge (Rectangle de tissus)\n\n-1 dé\n\n-1 chat \n\n-34 cartes photos\n\n-Règles du jeu",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2024-01-24",
-      "date_retour_prevue": "2026-11-27"
+      "date_acquisition": "2024-01-24"
     },
     {
       "id": "0144",
@@ -6924,10 +6921,11 @@
         "Développement du langage"
       ],
       "contenu": "-15 feuilles\n\n-3 pièces par lettre d'alphabet\n\n-Plateau de jeu/rangement",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-01-30"
+      "date_acquisition": "2024-01-30",
+      "date_retour_prevue": "2027-01-08"
     },
     {
       "id": "0935",
@@ -9412,11 +9410,10 @@
         "Développement du langage"
       ],
       "contenu": "- 1 Personnage\n\n- 1 Dé\n\n- 1 Balle de neige\n\n- 1 Planche de jeu\n\n- 40 Cartes association\n\n- 40 Cartes Catégorie\n\n- 40 Cartes son et rime\n\n- 1 Feuille de règlement",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2025-12-16",
-      "date_retour_prevue": "2026-11-27"
+      "date_acquisition": "2025-12-16"
     },
     {
       "id": "0139",
@@ -9887,10 +9884,11 @@
         "Développement physique"
       ],
       "contenu": "- 200 cartes\n- 1 sablier\n- 1 règle du jeu\n-",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2025-06-10"
+      "date_acquisition": "2025-06-10",
+      "date_retour_prevue": "2027-01-08"
     },
     {
       "id": "1015",
@@ -10275,11 +10273,10 @@
         "Développement du langage"
       ],
       "contenu": "-3 jeux de 54 cartes\n\n-Guide d'accompagnement / Règles du jeu",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2024-01-12",
-      "date_retour_prevue": "2027-01-02"
+      "date_acquisition": "2024-01-12"
     },
     {
       "id": "0209",
