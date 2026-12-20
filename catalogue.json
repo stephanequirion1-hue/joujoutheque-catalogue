@@ -1,7 +1,7 @@
 {
-  "derniere_mise_a_jour": "2026-12-19T11:05:02.890Z",
+  "derniere_mise_a_jour": "2026-12-20T11:15:13.941Z",
   "total": 1097,
-  "disponibles": 1003,
+  "disponibles": 1004,
   "jouets": [
     {
       "id": "0085",
@@ -11318,11 +11318,10 @@
         "Développement motricité fine"
       ],
       "contenu": "- 1 plan de jeu turquoise\n- 1 iceberg \n- 1 drapeau\n- 25 pingouins ( 1 en supplémentaire)\n-",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2025-05-28",
-      "date_retour_prevue": "2026-12-31"
+      "date_acquisition": "2025-05-28"
     },
     {
       "id": "0804",
