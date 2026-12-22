@@ -1,7 +1,7 @@
 {
-  "derniere_mise_a_jour": "2026-12-21T13:37:09.029Z",
+  "derniere_mise_a_jour": "2026-12-22T13:00:10.085Z",
   "total": 1097,
-  "disponibles": 1004,
+  "disponibles": 1006,
   "jouets": [
     {
       "id": "0085",
@@ -2985,11 +2985,10 @@
         "Développement affectif"
       ],
       "contenu": "-1 Bateau Bowser avec 5 hélices et 1 pointe jaune au bout (manques 3 hélices et la pointe jaune )\n-4 petites figurines (Donkey Kong, Yoshi, Mario, Peach) \n-5 grosses figurines (Mario, Bowser, Toad, Toadette, princesse Rosalina) Sac de figurine dans l'armoire blanche sac # 0598\n-1 baton avec drapeau Mario\n-1 Château Peach\n-1 Château Bowser\nnote: manque petit mario va regarder chez-elle\nJessica Grondin.",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2025-05-08",
-      "date_retour_prevue": "2026-12-22"
+      "date_acquisition": "2025-05-08"
     },
     {
       "id": "0102",
@@ -3215,10 +3214,11 @@
         "Développement social"
       ],
       "contenu": "- 36 disques magnétiques\n\n- 1 dé symbole\n\n- 1 dé couleur",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-07-15"
+      "date_acquisition": "2026-07-15",
+      "date_retour_prevue": "2027-01-11"
     },
     {
       "id": "0257",
@@ -3227,11 +3227,10 @@
         "Développement motricité fine"
       ],
       "contenu": "-Clé d'auto sonore de marque Battat\n \n*Inclus 2 piles AAA",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2024-01-20",
-      "date_retour_prevue": "2026-12-29"
+      "date_acquisition": "2024-01-20"
     },
     {
       "id": "0348",
@@ -5770,10 +5769,11 @@
         "Développement motricité fine"
       ],
       "contenu": "-1 gros contenant M. Patate avec ses accessoires\n(1 casquette verte, 1 nez, 1 yeux, 1 bouche, 2 oreilles)\n-2 grosse patates et accessoires\n(2 bottes-pantalons bleues, 1 cheveu blond, 1 casquette verte, 1 casquette verte fleur, 2 yeux, 4 oreilles, 2 lunettes, 1 moustache, 2 bouches, 4 mains, 2 nez)",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-01-18"
+      "date_acquisition": "2024-01-18",
+      "date_retour_prevue": "2027-01-11"
     },
     {
       "id": "1051",
@@ -6507,10 +6507,11 @@
         "Développement social"
       ],
       "contenu": "-2 plateaux de jeu\n\n-4 feuilles de personnages recto-verso\n\n-Règles du jeu",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2024-01-18"
+      "date_acquisition": "2024-01-18",
+      "date_retour_prevue": "2027-01-11"
     },
     {
       "id": "0417",
@@ -6773,11 +6774,10 @@
         "Développement social"
       ],
       "contenu": "- 300 cartes de chansons Rock\n\n- 37 jetons Hitster",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-04-19",
-      "date_retour_prevue": "2026-12-30"
+      "date_acquisition": "2026-04-19"
     },
     {
       "id": "0052",
@@ -7518,7 +7518,7 @@
       "disponible": false,
       "photo": null,
       "date_acquisition": "2026-04-21",
-      "date_retour_prevue": "2026-12-30"
+      "date_retour_prevue": "2027-01-11"
     },
     {
       "id": "0714",
@@ -7564,11 +7564,10 @@
         "Développement motricité fine"
       ],
       "contenu": "- 50 pièces",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2024-12-18",
-      "date_retour_prevue": "2026-12-22"
+      "date_acquisition": "2024-12-18"
     },
     {
       "id": "0024",
@@ -10758,11 +10757,10 @@
         "Développement social"
       ],
       "contenu": "- 1 poupée\n- 1 pousette rose et blanche en plastique\n- 1 paire de soulier,1 pyjamas bleu, 1 bavette bleu, 1 collier avec médaille argent, 1 chapeau bleu.\n- 1 couche, 1 paire de lunette, 1 suce bleu, 1 biberon bleu,\n- 1 salopette jeans avec t-shirt et chapeau\n- 1 jean\n- 1 pyjamas à carreaux rouge",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-01-13",
-      "date_retour_prevue": "2026-12-30"
+      "date_acquisition": "2026-01-13"
     },
     {
       "id": "0256",
@@ -11586,11 +11584,10 @@
         "Développement du langage"
       ],
       "contenu": "- 10 cartes sons modèles\n\n- 4 caches\n\n- 58 carte sons et cartes rimes\n\n- 1 carte Mistigri",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-09-10",
-      "date_retour_prevue": "2026-12-29"
+      "date_acquisition": "2026-09-10"
     },
     {
       "id": "0993",
@@ -12569,10 +12566,11 @@
         "Développement social"
       ],
       "contenu": "-  Aucun accessoires",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-02-13"
+      "date_acquisition": "2026-02-13",
+      "date_retour_prevue": "2027-01-11"
     },
     {
       "id": "1157",
