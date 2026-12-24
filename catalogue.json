@@ -1,7 +1,7 @@
 {
-  "derniere_mise_a_jour": "2026-12-23T12:45:11.333Z",
+  "derniere_mise_a_jour": "2026-12-24T12:51:04.406Z",
   "total": 1097,
-  "disponibles": 1006,
+  "disponibles": 1001,
   "jouets": [
     {
       "id": "0085",
@@ -1159,10 +1159,11 @@
         "Développement cognitif"
       ],
       "contenu": "- 90 cartes de jeu\n- 24 pièces de cerveau",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-02-25"
+      "date_acquisition": "2026-02-25",
+      "date_retour_prevue": "2027-01-13"
     },
     {
       "id": "0482",
@@ -5830,10 +5831,11 @@
         "Développement social"
       ],
       "contenu": "- 64 cartes action\n- 21 disque de déplacement\n- 6 personnages\n- 1 plateau\n- 1 guide et 1 instruction",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-02-06"
+      "date_acquisition": "2026-02-06",
+      "date_retour_prevue": "2027-01-13"
     },
     {
       "id": "0991",
@@ -6605,11 +6607,10 @@
         "Développement social"
       ],
       "contenu": "-6 bandeaux\n-16 badge de scone\n-1 sablier\n-69 cartes illustrées\n-3 cartes de questions\n-Règles du jeu",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2024-01-17",
-      "date_retour_prevue": "2026-12-13"
+      "date_acquisition": "2024-01-17"
     },
     {
       "id": "0223",
@@ -6750,10 +6751,11 @@
         "Développement affectif"
       ],
       "contenu": "-Jeu hitster",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2025-04-13"
+      "date_acquisition": "2025-04-13",
+      "date_retour_prevue": "2027-01-13"
     },
     {
       "id": "1069",
@@ -6774,10 +6776,11 @@
         "Développement social"
       ],
       "contenu": "- 300 cartes de chansons Rock\n\n- 37 jetons Hitster",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-04-19"
+      "date_acquisition": "2026-04-19",
+      "date_retour_prevue": "2027-01-13"
     },
     {
       "id": "0052",
@@ -10493,7 +10496,7 @@
       "disponible": false,
       "photo": null,
       "date_acquisition": "2024-01-22",
-      "date_retour_prevue": "2026-12-13"
+      "date_retour_prevue": "2027-01-13"
     },
     {
       "id": "0127",
@@ -12193,7 +12196,7 @@
       "disponible": false,
       "photo": null,
       "date_acquisition": "2025-04-01",
-      "date_retour_prevue": "2026-12-13"
+      "date_retour_prevue": "2027-01-13"
     },
     {
       "id": "1156",
@@ -12215,10 +12218,11 @@
         "Développement social"
       ],
       "contenu": "- 231 cartes français/anglais\n- 8 crayons de plomb\n- Bloc-Notes\n- Bloc-notes de pointage\n- instructions français/anglais",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2025-12-30"
+      "date_acquisition": "2025-12-30",
+      "date_retour_prevue": "2027-01-13"
     },
     {
       "id": "1190",
@@ -12750,10 +12754,11 @@
         "Développement social"
       ],
       "contenu": "Total de 540 cartes:\n- 85 cartes Improbable (Mauve)\n\n- 85 cartes Plaisir (Orange)\n\n- 85 cartes Mature (Bleu)\n\n- 85 cartes Scolaire (Vert)\n\n- 115 cartes Challenge (Rouge)\n\n- 10 cartes C'est Superbe/Ça va pas du tout (Jaune sur le recto, blanc et noir sur le verso)\n\n- 10 cartes Hésite Pas À Débuter (Brune)\n\n- 65 cartes Hésite Pas À Gagner",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2025-07-23"
+      "date_acquisition": "2025-07-23",
+      "date_retour_prevue": "2027-01-13"
     },
     {
       "id": "0559",
