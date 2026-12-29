@@ -1,7 +1,7 @@
 {
-  "derniere_mise_a_jour": "2026-12-28T14:54:20.123Z",
+  "derniere_mise_a_jour": "2026-12-29T14:01:13.899Z",
   "total": 1097,
-  "disponibles": 1001,
+  "disponibles": 1000,
   "jouets": [
     {
       "id": "0085",
@@ -5117,10 +5117,11 @@
         "Développement social"
       ],
       "contenu": "35 cartes expédition\n1 plateau de jeu\n16 cartes décision\n100 pierres précieuses\n5 tuiles Entrée de grotte\n8 pions\n8 coffres\nrègles du jeu",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-05-20"
+      "date_acquisition": "2026-05-20",
+      "date_retour_prevue": "2027-01-19"
     },
     {
       "id": "0379",
@@ -5177,11 +5178,10 @@
         "Développement cognitif"
       ],
       "contenu": "- 2x12 molette/engrenage de vote (24 au total, 2 de chaque couleur)\n\n- 12 pions lapin en bois\n\n- 84 cartes\n\n- instruction de construction\n\n- 1 plateau de jeu\n\n- règlement en français et en anglais",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2025-08-02",
-      "date_retour_prevue": "2027-01-07"
+      "date_acquisition": "2025-08-02"
     },
     {
       "id": "0858",
@@ -11514,10 +11514,11 @@
         "Développement cognitif"
       ],
       "contenu": "150 cartes de jeu\nfeuilles de pointages + 8 feuilles plastifiée\n1 crayon à encre sèche",
-      "statut": "Disponible",
-      "disponible": true,
+      "statut": "Emprunté",
+      "disponible": false,
       "photo": null,
-      "date_acquisition": "2026-04-21"
+      "date_acquisition": "2026-04-21",
+      "date_retour_prevue": "2027-01-19"
     },
     {
       "id": "0244",
