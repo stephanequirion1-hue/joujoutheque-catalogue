@@ -1,7 +1,7 @@
 {
-  "derniere_mise_a_jour": "2026-12-29T14:01:13.899Z",
+  "derniere_mise_a_jour": "2026-12-30T13:14:03.395Z",
   "total": 1097,
-  "disponibles": 1000,
+  "disponibles": 1004,
   "jouets": [
     {
       "id": "0085",
@@ -4959,11 +4959,10 @@
         "Développement social"
       ],
       "contenu": "- 48 cartes\n- 12 cubes\n- instructions",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-02-23",
-      "date_retour_prevue": "2026-12-30"
+      "date_acquisition": "2026-02-23"
     },
     {
       "id": "1052",
@@ -9362,11 +9361,10 @@
         "Développement social"
       ],
       "contenu": "- 1 planche de jeu\n- 4 pions et 4 supports\n- 24 lettres rouges\n- 24 lettres bleus\n- 24 lettres verts\n- 24 lettres jaunes\n- 52 cartes facteur\n- 1 dé\n- règles du jeu",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2024-11-20",
-      "date_retour_prevue": "2026-12-17"
+      "date_acquisition": "2024-11-20"
     },
     {
       "id": "0251",
@@ -10991,11 +10989,10 @@
         "Développement social"
       ],
       "contenu": "220 cartes blanche (questions)\n56 carte orange\nrèglement",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2025-08-02",
-      "date_retour_prevue": "2026-12-31"
+      "date_acquisition": "2025-08-02"
     },
     {
       "id": "0515",
@@ -11672,11 +11669,10 @@
         "Développement social"
       ],
       "contenu": "40 jetons \n - 7 blancs, 7 bleus, 7 rouges, 7 verts, 7 noirs, 5 jaunes\n90 cartes\n- 40 niveau 1, 30 niveau 2, 20 niveau 3\n10 tuiles Nobles\n1 marqueur diamant\n2 livrets de règles (français et anglais)",
-      "statut": "Emprunté",
-      "disponible": false,
+      "statut": "Disponible",
+      "disponible": true,
       "photo": null,
-      "date_acquisition": "2026-04-30",
-      "date_retour_prevue": "2026-12-17"
+      "date_acquisition": "2026-04-30"
     },
     {
       "id": "0216",
